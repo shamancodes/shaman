@@ -1,1 +1,2 @@
-loadstring(game:HttpGet("https://pasteblox.com/raw/v356vky68p"))()
+script_key="PASTE-YOUR-KEY-HERE";
+loadstring(game:HttpGet("https://vampauth.com/v1/loaders/1c85752ae70fe7923bbcaf84144f28cf.lua"))()
